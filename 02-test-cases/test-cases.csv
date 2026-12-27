@@ -1,0 +1,9 @@
+ID,Module,Priority,Title,Preconditions,Steps,Expected Result,Status,Notes
+TC-001,Practice,P0,Luyện 1 Part và lưu đáp án từng câu,Mở đề PUBLIC (VD: ETS 2027 Test 1),"1. Chọn Part 5\n2. Chọn đáp án câu 101\n3. Tải lại trang (F5)",Đáp án câu 101 vẫn được giữ nguyên từ server,Not Run,
+TC-002,Practice,P0,Xử lý xung đột 2 tab (Revision 409),Mở cùng 1 lượt luyện ở Tab A và Tab B,"1. Chọn đáp án câu 101 ở Tab A\n2. Chọn đáp án khác cho câu 101 ở Tab B",Hệ thống phát hiện xung đột revision và yêu cầu đồng bộ lại dữ liệu mới nhất,Not Run,
+TC-003,Timed,P0,Kiểm tra loa trước khi vào phòng thi thử,Ở trang Thi thử,"1. Chọn 1 đề PUBLIC\n2. Bấm thử loa\n3. Xác nhận vào thi",Âm thanh phát rõ; nút bắt đầu thi chỉ mở sau khi xác nhận thử loa,Not Run,Test kỹ trên iOS Safari
+TC-004,Timed,P0,Mất mạng tạm thời trong lúc thi Reading,Đang trong 75 phút Reading,"1. Tắt mạng (Offline)\n2. Chọn đáp án 2 câu tiếp theo\n3. Bật lại mạng",Đáp án được giữ tạm trên tab và tự đồng bộ lại khi có mạng (đồng hồ vẫn chạy đúng giờ server),Not Run,
+TC-005,Timed,P1,Đánh dấu câu hỏi (Flag) ở phần Reading,Đang thi Reading (câu 101-200),"1. Bấm đánh dấu câu 105\n2. Chuyển sang câu khác rồi quay lại",Trạng thái đánh dấu của câu 105 được giữ nguyên,Not Run,
+TC-006,Passport,P1,Điều kiện đóng dấu Hộ chiếu,"Hoàn thành cả đề 200 câu","1. Nộp bài đủ 200 câu với thời gian > 60 phút\n2. Kiểm tra trường hợp <= 60 phút hoặc còn câu trống",Chỉ cấp dấu khi đủ 200 câu VÀ thời gian > 60 phút,Not Run,
+TC-007,Review,P1,Chữa nghe với mốc A-B và lùi 5 giây,Đã nộp bài có phần Listening,"1. Mở màn hình chữa câu Listening\n2. Chọn mốc A và B\n3. Bấm lùi 5s",Audio lặp đúng đoạn A-B và lùi chính xác 5 giây,Not Run,
+TC-008,Auth,P0,Đăng nhập và giữ phiên làm việc,Có tài khoản hợp lệ,"1. Đăng nhập tại /login\n2. F5 trang\n3. Đăng xuất",Giữ phiên sau F5; sau khi đăng xuất không truy cập được dữ liệu riêng của tài khoản,Not Run,

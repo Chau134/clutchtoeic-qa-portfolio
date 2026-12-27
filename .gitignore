@@ -1,0 +1,8 @@
+# Private AI context & local machine notes (do not push to GitHub)
+GEMINI.md
+
+# Local raw artifacts / temp files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
